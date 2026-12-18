@@ -7,6 +7,7 @@ Mellune is a private, self-guided wellbeing web app. Read the product documents 
 ## Read first
 
 - [Product scope](_docs/product/SCOPE.md) — what the MVP includes and what is out of scope.
+- [Product spec](_docs/product/SPEC.md) — the first slice: shared header, Home, Explore, Progress, and Journal.
 - [Architecture](_docs/product/ARCHITECTURE.md) — proposed stack and the decisions that are still open.
 - [Data model](_docs/product/DATA_MODEL.md) — conceptual entities and persistence rules. Not a final schema.
 - [Design](_docs/design/DESIGN.md) — Stitch screens and the design system.

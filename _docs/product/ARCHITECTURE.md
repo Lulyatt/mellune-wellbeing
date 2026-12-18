@@ -212,14 +212,15 @@ A feature is not complete until it:
 
 ## 12. Open architecture decisions
 
+Client-side routing is decided in [ADR 0001: Client-side routing](adr/0001-client-side-routing.md). It is not an open decision.
+
 1. **Database selection:** Firestore is the current preferred direction, but compare it with PostgreSQL and prototype important queries, relationships, calendar aggregation, reporting, data export and transactional requirements before final commitment. Do not treat the current collection sketch as a final schema.
 2. **Additional encryption:** investigate client-side/application-level encryption for journal and other sensitive records, including key management, recovery, search, summaries and cross-device use.
 3. **Observability hosting:** decide between self-hosting Prometheus/Loki/Tempo/Grafana and managed services.
 4. **MFA implementation:** confirm Firebase plan/provider constraints and supported factors.
-5. **Routing library:** choose during frontend setup; not yet decided.
-6. **Exact Netlify/Firebase environment mapping:** specify during deployment setup.
-7. **Monitoring rollout:** define MVP baseline versus later instrumentation milestones.
-8. **Custom tracker categories:** product decision remains open and may affect the eventual data model.
+5. **Exact Netlify/Firebase environment mapping:** specify during deployment setup.
+6. **Monitoring rollout:** define MVP baseline versus later instrumentation milestones.
+7. **Custom tracker categories:** product decision remains open and may affect the eventual data model.
 
 ## 13. Architecture decision records
 
