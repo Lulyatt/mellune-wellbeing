@@ -19,6 +19,6 @@ Mellune is a private, self-guided wellbeing web app. Read the product documents 
 
 Follow the approved scope and these rules. Do not add features, dependencies, or architecture changes that are not in those documents. If a requirement is unclear or two documents disagree, stop and ask.
 
-The active backlog is [_docs/tasks.md](_docs/tasks.md). Work the next open task only. Do not add feature tasks until `SPEC.md` exists.
+The active backlog is the GitHub issues listed in [_docs/tasks.md](_docs/tasks.md). Work the next open issue only. Do not add feature tasks until `SPEC.md` exists.
 
 Open decisions stay open until they are recorded. Firestore versus PostgreSQL is not decided. Do not start feature implementation from the scope alone.
